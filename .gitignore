@@ -1,0 +1,87 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+Generated\ Files/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Visual Studio 2019/2022 cache/options
+.vs/
+.vscode/
+
+# Build logs
+*.log
+
+# Windows image thumbnails
+Thumbs.db
+
+# NuGet
+*.nupkg
+# The packages folder can be ignored because of PackageReference
+**/packages/*
+!**/packages/build/
+!**/packages/repositories.config
+
+# DotCover
+.idea/
+*.dotCover
+
+# JetBrains Rider
+.idea/
+
+# Publish output
+publish/
+AppPackages/
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+
+# Others
+*.dbmdl
+*.bak
+*.tmp
+*.cache
+*.config.user
+*.pidb
+*.svclog
+
+# Rider
+.idea/
+
+# ReSharper
+_ReSharper*/
+*.ReSharper
+*.DotSettings.user
+
+# Windows Installer files
+*.msi
+*.exe
+
+# Git folder settings
+.git/
+
+# Runtime-specific
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# VS for Mac
+*.pidb
+*.userprefs
+
+# .NET Core
+project.assets.json
+project.razor.json
+
+# Windows-specific files
+Desktop.ini
+$RECYCLE.BIN/
+
+# Optional: if you're using Publish profiles
+Properties/PublishProfiles/
